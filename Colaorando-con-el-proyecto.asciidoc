@@ -1,0 +1,4 @@
+Welcome to the mejorandogit wiki!
+
+
+Para subir y actualizar datos deben usar terminal Git
